@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: oklch(100% 0 0);
+  --color-foreground: oklch(0% 0 0);
+  --color-card: oklch(100% 0 0);
+  --color-card-foreground: oklch(0% 0 0);
+  --color-popover: oklch(100% 0 0);
+  --color-popover-foreground: oklch(0% 0 0);
+  --color-primary: #7c3fff;
+  --color-primary-foreground: oklch(100% 0 0);
+  --color-secondary: oklch(96.3% 0 0);
+  --color-secondary-foreground: oklch(13.2% 0.006 285.885);
+  --color-muted: oklch(96.3% 0 0);
+  --color-muted-foreground: oklch(53.6% 0.016 285.938);
+  --color-accent: oklch(96.3% 0 0);
+  --color-accent-foreground: oklch(13.2% 0.006 285.885);
+  --color-destructive: oklch(57.7% 0.245 27.325);
+  --color-destructive-foreground: oklch(100% 0 0);
+  --color-border: oklch(89.6% 0.004 285.938);
+  --color-input: oklch(89.6% 0.004 285.938);
+  --color-ring: #7c3fff;
+}
